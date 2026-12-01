@@ -15,7 +15,7 @@
   <a href="https://volt-voyage-generator-hub.lovable.app">
     🌐 VISIT LIVE WEBSITE
   </a>
-</p>## 🌐 Live Website
+</p>
 
 
 
